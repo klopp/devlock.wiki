@@ -1,1 +1,14 @@
-Run xinput and find needed device id:
+=== Find needed device id: === 
+
+=== Copy icons: ===
+
+==== or ====
+create own icons with names ''9-on.png'' and ''9-off.png''
+
+=== Run ===
+
+(device will be locked after script start)
+
+==== or ====
+
+to unlock device at start.
