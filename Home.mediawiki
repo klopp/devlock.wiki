@@ -24,7 +24,10 @@ Last line in this example, ''USB USB Keykoard'' (ID ''9'').
  [23:16:52] klopp:devlock $ cp i/kb-off.png i/9-on.png
 
 ==== or ====
-create own icons with names ''9-on.png'' and ''9-off.png''
+create your own icons with names ''9-on.png'' and ''9-off.png'' and put them in ''i'' subdirectory of ''devlock.pl'' script.
+
+==== or ====
+do nothing to use default icons
 
 === Run ===
 
