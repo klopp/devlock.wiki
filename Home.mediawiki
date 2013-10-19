@@ -40,3 +40,8 @@ do nothing to use default icons
  [23:17:12] klopp:devlock $ ./devlock.pl 9 unlock
 
 to unlock device at start.
+
+=== Controls ===
+# Left-click: switch locking
+# Right-click: unlock and exit
+# SIGHUP: reload icons
