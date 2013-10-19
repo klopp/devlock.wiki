@@ -1,0 +1,18 @@
+===== Device unlocked, default icon: =====
+__NOTOC__
+<img src="http://klopp.net.ru/Perl/devlock/dev-on.png">
+
+===== Device unlocked, default icon, tooltip on mouseover: =====
+<img src="http://klopp.net.ru/Perl/devlock/dev-on-tt.png">
+
+===== Device locked, default icon: =====
+<img src="http://klopp.net.ru/Perl/devlock/dev-off.png">
+
+===== Device locked, default icon, tooltip on mouseover: =====
+<img src="http://klopp.net.ru/Perl/devlock/dev-off-tt.png">
+
+===== Device unlocked, custom icon: =====
+<img src="http://klopp.net.ru/Perl/devlock/kb-on.png">
+
+===== Device locked, custom icon: =====
+<img src="http://klopp.net.ru/Perl/devlock/kb-off.png">
