@@ -16,3 +16,6 @@ __NOTOC__
 
 ===== Device locked, custom icon: =====
 <img src="http://klopp.net.ru/Perl/devlock/kb-off.png">
+
+==== Keyboard unlocked, touchpad locked, custom icons: ====
+<img src="http://klopp.net.ru/Perl/devlock/tp-kb.png">
